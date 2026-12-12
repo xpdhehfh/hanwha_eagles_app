@@ -2,6 +2,7 @@
 library(showtext)
 font_add_google("Nanum Gothic", "nanumgothic")
 showtext.auto()
+library(curl)
 
 library(shiny)
 library(ggplot2)
